@@ -16,9 +16,9 @@ Background in Python backend development (Django, DRF, PostgreSQL).
 | [instagram_clone](https://github.com/gyelmuratov/instagram_clone) | REST API with Django REST Framework |
 
 ## 🛠 Tech stack
-**ML:** Python · NumPy · pandas · scikit-learn · Matplotlib · PyTorch (learning)
-**Backend:** Django · DRF · PostgreSQL · REST APIs
-**Tools:** Git · Linux · VS Code · Jupyter
+- **ML:** Python · NumPy · pandas · scikit-learn · Matplotlib · PyTorch (learning)
+- **Backend:** Django · DRF · PostgreSQL · REST APIs
+- **Tools:** Git · Linux · VS Code · Jupyter
 
 ## 📫 Contact
 [LinkedIn](https://www.linkedin.com/in/gulam-yelmuratov-96ba49350)
