@@ -1,27 +1,24 @@
 # Hi, I'm Gulam 👋
 
-Python developer transitioning from **backend development** to **AI / Machine Learning**.
-Based in Tashkent, Uzbekistan.
+Network administrator at a bank, moving into **Machine Learning and Computer Vision**.
+Background in Python backend development (Django, DRF, PostgreSQL).
 
-### 🔭 Currently
-- Learning machine learning: data preprocessing, feature engineering, clustering, model evaluation
-- Building ML projects on real-world datasets
+## 🔭 What I'm doing now
+- Implementing classic ML algorithms **from scratch with NumPy** to understand the math behind them
+- Learning **Deep Learning with PyTorch**, aiming at Computer Vision
+- Looking for an **ML / Computer Vision internship**
 
-### 🧠 ML / Data
-`Python` `pandas` `NumPy` `scikit-learn` `matplotlib` `seaborn` `Jupyter / Colab`
+## 📂 Featured projects
+| Project | What it is |
+|---|---|
+| [ml-from-scratch](https://github.com/gyelmuratov/ml-from-scratch) | Linear/Logistic Regression, KNN from scratch; Titanic pipeline (EDA → feature engineering → tuned Gradient Boosting, **84.4% CV accuracy**) |
+| [goodreads](https://github.com/gyelmuratov/goodreads) | Django + DRF web app with unit tests |
+| [instagram_clone](https://github.com/gyelmuratov/instagram_clone) | REST API with Django REST Framework |
 
-Methods I've used: K-Means clustering, PCA, StandardScaler, Elbow & Silhouette analysis
+## 🛠 Tech stack
+**ML:** Python · NumPy · pandas · scikit-learn · Matplotlib · PyTorch (learning)
+**Backend:** Django · DRF · PostgreSQL · REST APIs
+**Tools:** Git · Linux · VS Code · Jupyter
 
-### ⚙️ Backend background
-`Django` `Django REST Framework` `PostgreSQL` `HTML/CSS/JS` `unittest`
-
-I can take a model beyond the notebook: wrap it in an API and serve it.
-
-### 📌 Projects
-| Project | Description |
-|---------|-------------|
-| Customer segmentation | Clustering bank-style customers by transaction behavior (K-Means, PCA, feature engineering) — *coming soon* |
-| [goodreads](https://github.com/gyelmuratov/goodreads) | Book review platform built with Django & DRF, with unit tests |
-
-### 📫 Contact
-[LinkedIn](https://www.linkedin.com/in/gulam-yelmuratov-96ba49350/)
+## 📫 Contact
+[LinkedIn](https://www.linkedin.com/in/gulam-yelmuratov-96ba49350)
